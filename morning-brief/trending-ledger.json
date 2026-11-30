@@ -1,5 +1,5 @@
 {
-  "issue": "2026-11-28",
+  "issue": "2026-11-30",
   "note": "GitHub 趋势榜跨期去重台账：记录每期已展示项目与当时星标数。后续各期从周榜候选池中排除这些项目（除非触发回访规则：星标较首次收录时暴涨 >=3 倍，或有重大版本发布，才以一句话'回访'形式再提）。",
   "revisit_rule": "stars_now >= 3 * stars_at_show 或重大版本",
   "shown": [
@@ -505,6 +505,30 @@
       "born": "2026-11-19",
       "first_shown": "2026-11-28",
       "stars_at_show": 255,
+      "featured": false
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "category": "ai-tool",
+      "born": "2026-11-22",
+      "first_shown": "2026-11-30",
+      "stars_at_show": 1288,
+      "featured": true
+    },
+    {
+      "repo": "hovocope135-tech/DSH-projects",
+      "category": "dsh-plugin",
+      "born": "2026-11-17",
+      "first_shown": "2026-11-30",
+      "stars_at_show": 570,
+      "featured": true
+    },
+    {
+      "repo": "matheusmongarde/garimpo",
+      "category": "sales-tool",
+      "born": "2026-11-24",
+      "first_shown": "2026-11-30",
+      "stars_at_show": 271,
       "featured": false
     }
   ],
