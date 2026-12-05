@@ -1,5 +1,5 @@
 {
-  "issue": "2026-11-30",
+  "issue": "2026-12-05",
   "note": "GitHub 趋势榜跨期去重台账：记录每期已展示项目与当时星标数。后续各期从周榜候选池中排除这些项目（除非触发回访规则：星标较首次收录时暴涨 >=3 倍，或有重大版本发布，才以一句话'回访'形式再提）。",
   "revisit_rule": "stars_now >= 3 * stars_at_show 或重大版本",
   "shown": [
@@ -529,6 +529,70 @@
       "born": "2026-11-24",
       "first_shown": "2026-11-30",
       "stars_at_show": 271,
+      "featured": false
+    },
+    {
+      "repo": "wrong-nebula/forma",
+      "category": "ai-tool",
+      "born": "2026-12-02",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 7747,
+      "featured": true
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "category": "security",
+      "born": "2026-11-30",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 780,
+      "featured": true
+    },
+    {
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "category": "model",
+      "born": "2026-12-03",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 888,
+      "featured": true
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "category": "edu",
+      "born": "2026-12-02",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 1404,
+      "featured": false
+    },
+    {
+      "repo": "finiteloop/truss",
+      "category": "lang",
+      "born": "2026-11-30",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 824,
+      "featured": false
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "category": "ai-tool",
+      "born": "2026-11-29",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 650,
+      "featured": false
+    },
+    {
+      "repo": "antfu/img-auto-parallax",
+      "category": "web",
+      "born": "2026-11-30",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 894,
+      "featured": false
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "category": "ai-tool",
+      "born": "2026-12-03",
+      "first_shown": "2026-12-05",
+      "stars_at_show": 751,
       "featured": false
     }
   ],
